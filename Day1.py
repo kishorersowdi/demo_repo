@@ -1,2 +1,5 @@
-"print('Hello world')" 
-"print('Hello World!')\nprint('Another line')" 
+print('Hello world')
+def func_add(a,b):
+    return a + b
+
+    
